@@ -112,3 +112,12 @@ MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
 # 12. 默认 ID 类型
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+# 允许前端 3000 端口访问
+CORS_ALLOWED_ORIGINS = [
+    "http://127.0.0.1:3000",
+    "http://localhost:3000",
+]
+
+# 或者为了方便开发测试，允许所有来源（生产环境不建议）：
+# CORS_ALLOW_ALL_ORIGINS = True
